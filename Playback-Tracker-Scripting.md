@@ -30,3 +30,25 @@ Note: Visual studio's intellisense will generate text unimplemented functions. W
 	* You're free to define this code anywhere. Default trackers define their code in the UPBS Constatnts.cs
 6. Override the UXFDType getter. If you wish for an instance of this tracker to be mandatory, return the PBMandatory enum value. Otherwise, use AdditionalTrackers
 7. Override `GetCurrentValues()` and implement the same way you would for UXF
+
+# PBFrameData Creation
+Now that our Tracker is ready, we can begin defining how our data will be parsed and stored. Each instance of a FrameDataClass represents a single row of data. These are ultimately created and stored by the PBFrameLibrary, which creates 1 instance for every row in every tracker. Reflections and Visualizations can use the library as a lookup system to pull copies of your data as needed.
+
+1. Declare the variables that your tracker data will be parsed into.
+
+	a. You are free to assemble the data into any data structure as desired. For a more complex example, refer to PBSkinnedMeshFrameData.cs
+
+	b. Generally, you want to use the same data structures you retrived row data from in. i.e. if you recorded position and rotation from two Vector3's, the variables defined in your FrameData will be a Vector3 for position and a Vector3 for rotation.
+
+2. Make sure your FrameData class implements a default constructor, even if that constructor is empty
+3. Implement a copy constructor for easy dupliction
+4. Override ParseRowInternal() - This function defines how the csv data gets placed into the variables you defined in step 1.
+
+	a. The PBFrameParser that gets passed in is a pre-existing utility that allows you to associate row data with column names, and perform easy parsing
+
+5. Override GetClassHeader() - This returns a string array of every column in your class' data. Some helper functions are included to make the process of declaring headers more consistent and less tedious. Using base values in your result is essential and the order is important.
+
+# PBReflection Creation
+These scripts determine how FrameData is used to produce visual results during Playback's runtime. Reflections are automatically added to gameobjects in the heiarchy in place of trackers. Where there was once a tracker, there was now a reflection. This means that in most cases, Reflection code can be implemented on the same GameObject it's attached to.
+1. Override Refresh() - Fetch the FrameData from the (automatically) targeted UPBSTracker, and do something with it
+2. That's all :)
