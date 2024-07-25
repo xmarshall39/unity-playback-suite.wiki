@@ -6,6 +6,9 @@
 # Installation
 Download the latest UPBS package. This package will include UXF with minor alterations. If your project already has UXF installed, please refer to the merge guide for more info.
 
+# Examples
+An example scene with UPBS integration can be found at `Assets/UPBS Main/PlaybackInitialization.unity`. This scene features a simple environment where primitives change position and scale over time. A script will automatically initialize and advance UXF's Trials. Playing the scene will allow you to collect data loadable into a provided playback scene. Feel free to use this scene as a springboard for learning how UPBS is setup in an experiment.
+
 # Workflow
 UPBS is builds off of UXF, and thus project setup follows much of the same steps. You should be familiar with how to record experimental data with UXF before proceeding forward.
 
