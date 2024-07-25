@@ -1,6 +1,7 @@
 # Prerequisites
 * Unity Version 2020.3 or newer
 * Most recent [Addressables](https://docs.unity3d.com/Manual/com.unity.addressables.html) package
+* Text Mesh Pro
 * Compatibility cannot be guaranteed on older versions of Unity, especially those which aren't compatible with Addressables.
 
 # Installation
