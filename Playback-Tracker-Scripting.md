@@ -42,13 +42,13 @@ Now that our Tracker is ready, we can begin defining how our data will be parsed
 
 2. Make sure your FrameData class implements a default constructor, even if that constructor is empty
 3. Implement a copy constructor for easy dupliction
-4. Override ParseRowInternal() - This function defines how the csv data gets placed into the variables you defined in step 1.
+4. Override `ParseRowInternal()` - This function defines how the csv data gets placed into the variables you defined in step 1.
 
 	a. The PBFrameParser that gets passed in is a pre-existing utility that allows you to associate row data with column names, and perform easy parsing
 
-5. Override GetClassHeader() - This returns a string array of every column in your class' data. Some helper functions are included to make the process of declaring headers more consistent and less tedious. Using base values in your result is essential and the order is important.
+5. Override `GetClassHeader()` - This returns a string array of every column in your class' data. Some helper functions are included to make the process of declaring headers more consistent and less tedious. Using base values in your result is essential and the order is important.
 
 # PBReflection Creation
 These scripts determine how FrameData is used to produce visual results during Playback's runtime. Reflections are automatically added to gameobjects in the heiarchy in place of trackers. Where there was once a tracker, there was now a reflection. This means that in most cases, Reflection code can be implemented on the same GameObject it's attached to.
-1. Override Refresh() - Fetch the FrameData from the (automatically) targeted UPBSTracker, and do something with it
+1. Override `Refresh()` - Fetch the FrameData from the (automatically) targeted UPBSTracker, and do something with it
 2. That's all :)
