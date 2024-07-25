@@ -29,6 +29,7 @@ It's recommended that most or all Trackers have the same recording rate (typical
 	b. PBReflection - Uses a collection of PBFrameData to replicate the visual state of a tracked GameObject during Playback
 4. Apply the desired PBTrackers to objects in the experimental scene.
 5. During the application process, there are two tracker types which must be added to your scene:
+
 	a. PBGlobalTracker - Records global runtime data to help synchronize Playback
 	b. PBCameraTracker - Records data on Unity cameras and must be applied to the camera participants view the scene from
 6. Configure the Playback Scene Generator to preserve any unchanging visual stimuli in the scene.
