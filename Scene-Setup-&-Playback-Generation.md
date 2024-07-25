@@ -2,7 +2,7 @@
 There are two trackers that must be present in an experimental scene in order to collect valid data for playback:
 
 * PBCameraTracker - A tracker designed for the camera that renders the perspective seen by a participant. This becomes the default perspective that's shown during Playback. For recording additional perspectives on experimental Trials, refer to the section on Playback Cameras.
-* PBGlobalTracker - Stores global state information and allows playback to be configured to the specific needs of the scene. Details on how to include this arenin the next section.
+* PBGlobalTracker - Stores global state information and allows playback to be configured to the specific needs of the scene. Details on how to include this are in the next section.
 
 # Experimental Scene Setup
 Once you've finished scripting any necessary UPBSTrackers, it's time to start readying your scene for UPBS integration. The first step is to apply UPBSTrackers for all stimuli you wish to record, just like UXF. However, every step between adding Trackers and collecting data are new to UPBS.
@@ -28,7 +28,7 @@ UPBS maintains the UXF data output format, but adds directories that sort tracke
 
 UPBS also adds a "tracker info" file. This is .json formatted metadata on each tracker to facilitate Playback.
 
-# PLAYBACK SCENE GENERATION
+# Playback Scene Generation
 Playback scenes are created using a `PlaybackSceneGenerator` object, this is a `ScriptableOjbect` meaning you can define different generators to be used across various scenes.
 
 To get started, a scene generator can be created by right-clicking in the Asset window, and navigating to `Create > UPBS > Playback Scene Generator`. 
