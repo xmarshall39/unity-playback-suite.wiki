@@ -1,4 +1,4 @@
-# Prerequisites:
+# Prerequisites
 * Unity Version 2020.3 or newer
 * Most recent [Addressables](https://docs.unity3d.com/Manual/com.unity.addressables.html) package
 * Compatibility cannot be guaranteed on older versions of Unity, especially those which aren't compatible with Addressables.
@@ -6,14 +6,15 @@
 # Installation
 Download the latest UPBS package. This package will include UXF with minor alterations. If your project already has UXF installed, please refer to the merge guide for more info.
 
-# Workflow:
+# Workflow
 UPBS is builds off of UXF, and thus project setup follows much of the same steps. You should be familiar with how to record experimental data with UXF before proceeding forward.
 
 This guide will go into the ways in which UPBS differs from and extends the UXF setup process. It is assumed that any other requirements for UXF setup are prepared in advance (although the order doesn't really matter)
 
-# Overview:
--Create your experimental environment configured to use UXF as described in their documentation
--UPBS works as follows:
+# Overview
+First, create your experimental environment configured to use UXF as described in their documentation.
+
+UPBS works as follows:
 1. An experimental environment is created and all dynamic objects are identified. In this case, dynamic refers to any object that undergoes visual state change during runtime. This includes movement, changes in color or size, etc.
 2. Like UXF, Trackers are scripted for these objects to record their behavior. For UPBS compatibility, Trackers must inherit from the new PBTracker class
 
