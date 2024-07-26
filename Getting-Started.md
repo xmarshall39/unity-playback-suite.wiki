@@ -37,6 +37,7 @@ It's recommended that most or all Trackers have the same recording rate (typical
 5. During the application process, there are two tracker types which must be added to your scene:
 
 	a. PBGlobalTracker - Records global runtime data to help synchronize Playback
+
 	b. PBCameraTracker - Records data on Unity cameras and must be applied to the camera participants view the scene from
 6. Configure the Playback Scene Generator to preserve any unchanging visual stimuli in the scene.
 7. Generate a Playback variant of your scene. These scenes are what's used during Playback's runtime so the original requires no additional changes. You can have as many Playback scenes as you want.
