@@ -5,7 +5,7 @@
 * Compatibility cannot be guaranteed on older versions of Unity, especially those which aren't compatible with Addressables.
 
 # Installation
-Download the latest UPBS package. This package will include UXF with minor alterations. If your project already has UXF installed, please refer to the [Merge Guide] (https://github.com/xmarshall39/unity-playback-suite/wiki/Unity-Versioning-and-Merge-Guide) for more info.
+Download the latest UPBS package. This package will include UXF with minor alterations. If your project already has UXF installed, please refer to the [Merge Guide](https://github.com/xmarshall39/unity-playback-suite/wiki/Unity-Versioning-and-Merge-Guide) for more info.
 
 # Examples
 An example scene with UPBS integration can be found at `Assets/UPBS Main/PlaybackInitialization.unity`. This scene features a simple environment where primitives change position and scale over time. Meanwhile, a script will automatically initialize and advance UXF's Trials. Playing the scene will allow you to collect data loadable into a provided playback scene. Feel free to use this as a springboard for learning how UPBS is setup in an experiment.
