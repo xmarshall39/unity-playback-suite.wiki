@@ -4,11 +4,12 @@ UPBS uses a UXF version based on it's 2.4.3 release, which may not be ideal for 
 2. Open WinMerge and click `File > Open`
 3. For the first folder, browse to the UXF folder from the downloaded UPBS source. For the second, browse to the path of your project's UXF folder. Hit Compare
 4. Navigate to any changed files and double click to begin a merge.
-5. There are a few files where UPBS makes deliberate changes to UXF source code: `Tracker.cs`, `Trial.cs`, `MiniJSON.cs`. Those changes (as shown below) must be preserved. Often using the "Copy to Right" command will suffice.
-
-![Screenshot of Tracker.cs merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/TrackerMerge.PNG)
+5. There are a few files where UPBS makes deliberate changes to UXF source code: `Trial.cs`, `Tracker.cs`, `MiniJSON.cs`. Those changes (as shown below) must be preserved. Often using the "Copy to Right" command will suffice.
 
 ![Screenshot of Trial.cs merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/TrialMerge.PNG)
+
+![Screenshot of Tracker.cs merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/TrackerMerge.PNG)
+[For this one, only merge the UXFDataType diff highlighted red]
 
 ![Screenshot of MiniJSON merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/MiniJSONMerge.PNG)
 
