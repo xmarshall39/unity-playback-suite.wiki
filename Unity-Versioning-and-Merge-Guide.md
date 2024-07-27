@@ -3,6 +3,7 @@ UPBS uses a UXF version based on it's 2.4.3 release, which may not be ideal for 
 1. From the latest release or current source code, locate the UXF folder at `Assets/UXF`
 2. Open WinMerge and click `File > Open`
 3. For the first folder, browse to the UXF folder from the downloaded UPBS source. For the second, browse to the path of your project's UXF folder. Hit Compare
+![Winmerge Open Dialogue](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/WinmergeOpen.PNG)
 4. Navigate to any changed files and double click to begin a merge.
 5. There are a few files where UPBS makes deliberate changes to UXF source code: `Trial.cs`, `DataHandler.cs`, `MiniJSON.cs`, and `Tracker.cs`. Those changes (as shown below) must be preserved. Often using the "Copy to Right" command will suffice.
 
