@@ -1,6 +1,23 @@
-UPBS uses a UXF version based on it's [DATED] release, which may not be ideal for all developers. This guide is designed to assist in with cases such at the following:
-* A pre-existing project with UXF already installed
-* A UPBS-Integrated project seeking to upgrade/downgrade UXF versions
-1. Download a diff tool of your choosing. For this guide, I'll be using [WinMerge](https://winmerge.org/?lang=en).
-1. Acquire your target version of UXF from the UPBS source code
-3. Merge the target UXF version into 
+UPBS uses a UXF version based on it's 2.4.3 release, which may not be ideal for all developers. This guide is designed to assist in with a few specific cases where developers want to merge UPBS modifications to other UXF versions, but the techniques are broadly generalizable. To demonstrate the merging process, I'll be using [WinMerge](https://winmerge.org/?lang=en).
+## A pre-existing project with UXF already installed
+1. From the latest release or current source code, locate the UXF folder at `Assets/UXF`
+2. Open WinMerge and click `File > Open`
+3. For the first folder, browse to the UXF folder from the downloaded UPBS source. For the second, browse to the path of your project's UXF folder. Hit Compare
+4. Navigate to any changed files and double click to begin a merge.
+5. There are a few files where UPBS makes deliberate changes to UXF source code: `Tracker.cs`, `Trial.cs`, `MiniJSON.cs`. Those changes (as shown below) must be preserved. Often using the "Copy to Right" command will suffice.
+[]
+
+[]
+
+[]
+6. Now that UPBS changes have been copied, you can begin merging all other UXF changes into your project if desired.
+
+a. If your project's version of UXF is *newer* than the version used in UPBS, then you can likely ignore all other differences.
+
+b. If your project's version of UXF is *older* than the version used in UPBS, then you can likely use "Copy to Right" on all other differences
+
+## A UPBS-Integrated project seeking to upgrade/downgrade UXF versions
+1. Acquire your target version of UXF from their repository
+2. Open WinMerge and click `File > Open`
+3. For the first folder, browse to the UXF folder you just downloaded. For the second, browse to the path of your project's UXF folder (likely `Assets/UPBS.Package/UXF`). Hit Compare
+4. Merge all changes using the "Copy to Right" command except those highlighted in the above section
