@@ -18,9 +18,9 @@ UPBS uses a UXF version based on it's 2.4.3 release, which may not be ideal for 
 
 6. Now that UPBS changes have been copied, you can begin merging all other UXF changes into your project if desired.
 
-a. If your project's version of UXF is *newer* than the version used in UPBS, then you can likely ignore all other differences.
+    a. If your project's version of UXF is *newer* than the version used in UPBS, then you can likely ignore all other differences.
 
-b. If your project's version of UXF is *older* than the version used in UPBS, then you can likely use "Copy to Right" on all other differences
+    b. If your project's version of UXF is *older* than the version used in UPBS, then you can likely use "Copy to Right" on all other differences
 
 ## A UPBS-Integrated project seeking to upgrade/downgrade UXF versions
 1. Acquire your target version of UXF from their repository
