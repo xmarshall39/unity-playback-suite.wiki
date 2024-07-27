@@ -9,7 +9,7 @@ UPBS uses a UXF version based on it's 2.4.3 release, which may not be ideal for 
 ![Screenshot of Trial.cs merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/TrialMerge.PNG)
 
 ![Screenshot of Tracker.cs merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/TrackerMerge.PNG)
-[For this one, only merge the UXFDataType diff highlighted red]
+                                [For this one, only merge the UXFDataType diff highlighted red]
 
 ![Screenshot of MiniJSON merge](https://github.com/xmarshall39/unity-playback-suite/blob/master/docs/UPBS/Wiki_Images/MiniJSONMerge.PNG)
 
