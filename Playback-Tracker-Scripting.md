@@ -70,3 +70,5 @@ In some environments, it may be desirable to have tracked gameobjects that are S
          }
      }
 ```
+
+Now, when running the target scene in Playback, reflection prefabs will be automatically applied when the scene is loaded using Addressables.
