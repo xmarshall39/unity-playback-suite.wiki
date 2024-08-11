@@ -52,3 +52,20 @@ Now that our Tracker is ready, we can begin defining how our data will be parsed
 These scripts determine how FrameData is used to produce visual results during Playback's runtime. Reflections are automatically added to gameobjects in the heiarchy in place of trackers. Where there was once a tracker, there was now a reflection. This means that in most cases, Reflection code can be implemented on the same GameObject it's attached to.
 1. Override `Refresh()` - Fetch the FrameData from the (automatically) targeted UPBSTracker, and do something with it
 2. That's all :)
+
+# Dynamically Spawned Trackers
+In some environments, it may be desirable to have tracked gameobjects that are Spawned at runtime. Playback scene generation copies only the gameobjects currently present in the experimental scene, which means that instantiated objects require a bit more work.
+1. Ensure that the Playback Scene Generator used for the prefab's host scene is set as the default generator. More about scene generators can be found [here](https://github.com/xmarshall39/unity-playback-suite/wiki/Scene-Setup-&-Playback-Generation#playback-scene-generation).
+2. Create a prefab of your tracked object with any UPBSTracker's added in its prefab hierarchy. 
+3. One the object has been created and configured, right click on the prefab asset in the Project tab. Click `Create > UPBS > Create Reflection Prefab`. This creates a new prefab using the generator's replication process that will be spawned during playback.
+4. When implementing tracked object instantiation in code, use the `InitializeDynamicallySpawnedTracker()` function immediately after. This will setup all necessary Playback metadata for that object's instance.
+
+>     private void Start()
+>     {
+>         GameObject bullet = Instantiate(bulletPrefab, spawnPoint, transform.rotation, transform);
+
+>         if (bullet.TryGetComponent(out UPBS.Data.UPBSTracker tracker))
+>         {
+>             tracker.InitializeDynamicallySpawnedTracker(true, bullet.GetInstanceID());
+>         }
+>     }
