@@ -60,11 +60,13 @@ In some environments, it may be desirable to have tracked gameobjects that are S
 3. One the object has been created and configured, right click on the prefab asset in the Project tab. Click `Create > UPBS > Create Reflection Prefab`. This creates a new prefab using the generator's replication process that will be spawned during playback.
 4. When implementing tracked object instantiation in code, use the `InitializeDynamicallySpawnedTracker()` function immediately after. This will setup all necessary Playback metadata for that object's instance.
 
->     private void Start()
->     {
->         GameObject bullet = Instantiate(bulletPrefab, spawnPoint, transform.rotation, transform);
->         if (bullet.TryGetComponent(out UPBS.Data.UPBSTracker tracker))
->         {
->             tracker.InitializeDynamicallySpawnedTracker(true, bullet.GetInstanceID());
->         }
->     }
+```csharp
+     private void Start()
+     {
+         GameObject bullet = Instantiate(bulletPrefab, spawnPoint, transform.rotation, transform);
+         if (bullet.TryGetComponent(out UPBS.Data.UPBSTracker tracker))
+         {
+             tracker.InitializeDynamicallySpawnedTracker(true, bullet.GetInstanceID());
+         }
+     }
+```
