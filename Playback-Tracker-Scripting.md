@@ -63,7 +63,6 @@ In some environments, it may be desirable to have tracked gameobjects that are S
 >     private void Start()
 >     {
 >         GameObject bullet = Instantiate(bulletPrefab, spawnPoint, transform.rotation, transform);
-
 >         if (bullet.TryGetComponent(out UPBS.Data.UPBSTracker tracker))
 >         {
 >             tracker.InitializeDynamicallySpawnedTracker(true, bullet.GetInstanceID());
