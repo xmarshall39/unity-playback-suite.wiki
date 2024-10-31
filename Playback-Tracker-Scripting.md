@@ -14,7 +14,7 @@ These pre-existing trackers can be freely edited to better suit an experiment's 
 ---
 # PBTracker Creation
 
-1. Create a new C# script that inherits from PBTracker (not UXF's Tracker class)
+1. Create a new C# script that inherits from `UPBSTracker` (not UXF's Tracker class)
 2. Create two more C# scripts that we'll populate later. Name them in way that logically relates them to the `PBTracker` you just created
 
 	* A script inheriting `PBFrameData`
