@@ -12,7 +12,7 @@ Scripting behavior for Playback Trackers (i.e. members of the `UPBSTracker` clas
 These pre-existing trackers can be freely edited to better suit an experiment's needs. For example, field of view data can be scripted into the PBCameraTracker by adding code for an additional row of data. However, removing data or code from these classes may break the provided examples.
 
 ---
-# `UPBSTracker` Creation
+# UPBSTracker Creation
 
 1. Create a new C# script that inherits from `UPBSTracker` (not UXF's Tracker class)
 2. Create two more C# scripts that we'll populate later. Name them in way that logically relates them to the `UPBSTracker` you just created
