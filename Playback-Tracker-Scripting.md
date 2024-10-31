@@ -1,5 +1,5 @@
 # Intro
-Scripting behavior for Playback Trackers (i.e. members of the PBTracker class) can be one of the more technical and time intensive parts of UPBS setup. For experiments performing any simple changes in visual stimulus, a series of common use-case PBTracker types have been created:
+Scripting behavior for Playback Trackers (i.e. members of the `UPBSTracker` class) can be one of the more technical and time intensive parts of UPBS setup. For experiments performing any simple changes in visual stimulus, a series of common use-case `UPBSTracker` types have been created:
 * PBPositionRotationTracker
 * PBScaleTracker
 * PBColorTracker
@@ -12,10 +12,10 @@ Scripting behavior for Playback Trackers (i.e. members of the PBTracker class) c
 These pre-existing trackers can be freely edited to better suit an experiment's needs. For example, field of view data can be scripted into the PBCameraTracker by adding code for an additional row of data. However, removing data or code from these classes may break the provided examples.
 
 ---
-# PBTracker Creation
+# `UPBSTracker` Creation
 
 1. Create a new C# script that inherits from `UPBSTracker` (not UXF's Tracker class)
-2. Create two more C# scripts that we'll populate later. Name them in way that logically relates them to the `PBTracker` you just created
+2. Create two more C# scripts that we'll populate later. Name them in way that logically relates them to the `UPBSTracker` you just created
 
 	* A script inheriting `PBFrameData`
 
