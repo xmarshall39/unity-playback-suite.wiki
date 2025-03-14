@@ -1,1 +1,1 @@
-Welcome to the unity-playback-suite wiki! Here you will find documentation and guides.
+Welcome to the Unity Playback Suite wiki! Here, you will find documentation and guides for features, project setup, and more.
