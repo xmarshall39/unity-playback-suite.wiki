@@ -32,4 +32,7 @@ From the Playback Settings Menu, users can trigger a process that captures each 
 - To add camera perspectives to image rendering other than the main, attach a `PBRenderCamera` component to a GameObject with a Camera
 
 ## Converting Playback Frames to Video
+In order to convert your exported Playback frames into a video, you can use the following FFMPEG command when your root directory is within the images folder:
+```
 ffmpeg -f concat -safe 0 -i concat-demuxer.txt -fps_mode vfr -pix_fmt yuv420p output.mp4
+```
