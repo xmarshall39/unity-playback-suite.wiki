@@ -24,7 +24,7 @@ With that information, you can run `timestamp_converter.py` as follows:
 ```
 python timestamp_converter.py [EXTERNAL_CSV_PATH] [TIMESTAMP_COL_NAME] [UPBS_STARTING_TIMESTAMP]
 ```
-When imported into Unity, the default approach to resolving different external data with higher sampling rates than the original playback data is to use a zero-order hold approach. However, users have full control over what frames are used in playback through their implementation of [PBReflection components] (https://github.com/xmarshall39/unity-playback-system/wiki/Playback-Tracker-Scripting#pbreflection-creation) .
+When imported into Unity, the default approach to resolving different external data with higher sampling rates than the original playback data is to use a zero-order hold approach. However, users have full control over what frames are used in playback through their implementation of [PBReflection components](https://github.com/xmarshall39/unity-playback-system/wiki/Playback-Tracker-Scripting#pbreflection-creation) .
 
 ## Playback Image Rendering
 From the Playback Settings Menu, users can trigger a process that captures each frame of Playback as a .png image from the perspective of any configured cameras. The main Playback camera is setup by default. This Image Rendering process steps through every frame and renders the camera's view to a texture sorted within the Trial's `Post Process/ImageRendering` folder.
