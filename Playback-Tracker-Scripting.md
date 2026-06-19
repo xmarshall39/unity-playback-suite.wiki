@@ -31,6 +31,27 @@ Note: Visual studio's intellisense will generate text unimplemented functions. W
 6. Override the UXFDType getter. If you wish for an instance of this tracker to be mandatory, return the PBMandatory enum value. Otherwise, use AdditionalTrackers
 7. Override `GetCurrentValues()` and implement the same way you would for UXF
 
+```csharp
+        protected override UXFDataRow GetCurrentValues()
+        {
+            var row = base.GetCurrentValues();
+            row.AddRange
+                (
+                new List<(string, object)>()
+                {
+                    ("WorldPosition_x", transform.position.x),
+                    ("WorldPosition_y", transform.position.y),
+                    ("WorldPosition_z", transform.position.z),
+
+                    ("EulerRotation_x", transform.eulerAngles.x),
+                    ("EulerRotation_y", transform.eulerAngles.y),
+                    ("EulerRotation_z", transform.eulerAngles.z)
+                }
+                );
+            return row;
+        }
+```
+
 # PBFrameData Creation
 Now that our Tracker is ready, we can begin defining how our data will be parsed and stored. Each instance of a FrameDataClass represents a single row of data. These are ultimately created and stored by the PBFrameLibrary, which creates 1 instance for every row in every tracker. Reflections and Visualizations can use the library as a lookup system to pull copies of your data as needed.
 
