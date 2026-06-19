@@ -32,24 +32,24 @@ Note: Visual studio's intellisense will generate text unimplemented functions. W
 7. Override `GetCurrentValues()` and implement the same way you would for UXF
 
 ```csharp
-        protected override UXFDataRow GetCurrentValues()
-        {
-            var row = base.GetCurrentValues();
-            row.AddRange
-                (
-                new List<(string, object)>()
-                {
-                    ("WorldPosition_x", transform.position.x),
-                    ("WorldPosition_y", transform.position.y),
-                    ("WorldPosition_z", transform.position.z),
+     protected override UXFDataRow GetCurrentValues()
+     {
+        var row = base.GetCurrentValues();
+        row.AddRange
+            (
+            new List<(string, object)>()
+            {
+                ("WorldPosition_x", transform.position.x),
+                ("WorldPosition_y", transform.position.y),
+                ("WorldPosition_z", transform.position.z),
 
-                    ("EulerRotation_x", transform.eulerAngles.x),
-                    ("EulerRotation_y", transform.eulerAngles.y),
-                    ("EulerRotation_z", transform.eulerAngles.z)
-                }
-                );
-            return row;
-        }
+                ("EulerRotation_x", transform.eulerAngles.x),
+                ("EulerRotation_y", transform.eulerAngles.y),
+                ("EulerRotation_z", transform.eulerAngles.z)
+            }
+            );
+        return row;
+    }
 ```
 
 # PBFrameData Creation
