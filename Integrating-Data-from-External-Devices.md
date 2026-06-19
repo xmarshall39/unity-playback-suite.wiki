@@ -1,1 +1,1 @@
-TODO
+To Utilize externally collected data within playback, please refer to the [Post Process Pipeline](https://github.com/xmarshall39/unity-playback-system/wiki/Post-Process-Pipeline) section for more details.
