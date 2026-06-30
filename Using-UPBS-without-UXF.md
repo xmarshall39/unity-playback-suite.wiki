@@ -4,15 +4,26 @@ A minimal expectation of UPBS is that individual experimental trials produce dis
 
 . 
 └── Participant/
- └── Session/
- └── Trial/
- ├── Mandatory/
- │ ├── global.csv
- │ ├── camera.csv
- │ ├── global_meta.json
- │ └── camera_meta.json
- └── Additional/ 
-├── additional_1.csv
- └── additional_1.json 
+
+ &nbsp;&nbsp;└── Session/
+
+ &nbsp;&nbsp;&nbsp;&nbsp;└── Trial/
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── Mandatory/
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│ ├── global.csv
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│ ├── camera.csv
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│ ├── global_meta.json
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│ └── camera_meta.json
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Additional/ 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── additional_1.csv
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── additional_1.json 
+
 
 When loading data into UPBS, any Trial folder can be selected and within it is all information needed to initialize playback. Here, I’ll describe the contents of the Trial folder. A Trial folder will be created with two immediate child folders. The Mandatory subfolder will contain the bare minimum data necessary for playback to function and are byproducts of the two necessary Trackers mentioned earlier in the setup guide. First is the Global Tracker which creates global.csv and global.json.
